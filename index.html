@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моё приложение</title>
+
+    <!-- Чтобы выглядело как приложение -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #f2f2f7;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 12px;
+            background-color: #007AFF;
+            color: white;
+            cursor: pointer;
+        }
+
+        #hello {
+            margin-top: 30px;
+            font-size: 32px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <button onclick="showHello()">Запустить</button>
+    <div id="hello">Hello, World!</div>
+</div>
+
+<script>
+    function showHello() {
+        document.getElementById("hello").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
